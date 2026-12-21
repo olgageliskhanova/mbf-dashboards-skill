@@ -1,0 +1,5 @@
+{
+  "name": "mbf-dashboards",
+  "description": "Аналитика MBF только через готовые дашборды Metabase: где метрика, как читать, ссылка с фильтрами, к аналитику — если данных нет",
+  "author": {"name": "MBF Analytics"}
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mbf-analytics",
+  "description": "MBF: аналитика через дашборды Metabase для сотрудников с доступом через MCP-коннектор",
+  "owner": {"name": "MBF Analytics"},
+  "plugins": [
+    {
+      "name": "mbf-dashboards",
+      "description": "Где смотреть метрики MBF на дашбордах Metabase, как читать числа, ссылки с фильтрами, к кому идти, если данных нет",
+      "source": "./plugins/mbf-dashboards",
+      "category": "productivity"
+    }
+  ]
+}
