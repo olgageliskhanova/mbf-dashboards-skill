@@ -1,5 +1,5 @@
 {
   "name": "mbf-dashboards",
-  "description": "Аналитика MBF через Metabase и PostHog, нужны MCP-коннекторы: где метрика, как читать, ссылка с фильтрами, к аналитику — если данных нет. Рекомендуем Claude Opus 5.5–5.6 или Codex GPT-6.3-Astra, уровень мышления xhigh",
+  "description": "Аналитика MBF через Metabase и PostHog. Без доступа к их MCP-коннекторам работать не будет: где метрика, как читать, ссылка с фильтрами, к аналитику — если данных нет. Рекомендуем Claude Opus 5.5–5.6 или Codex GPT-6.3-Astra, уровень мышления xhigh",
   "author": {"name": "MBF Analytics"}
 }
