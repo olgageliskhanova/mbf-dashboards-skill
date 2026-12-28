@@ -45,12 +45,18 @@ Claude Code: `/model`, затем `/effort xhigh`. Codex: `/model` — там ж
 
 ## Как поставить
 
+**Проще всего — попросить агента.** Скопируйте ему целиком (подходит для Claude Code и Codex):
+```
+Поставь скилл https://github.com/olgageliskhanova/mbf-dashboards-skill по README. Потом проверь доступ к Metabase и PostHog пробным чтением и напиши, что подключено, а без чего скилл работать не будет.
+```
+Просьбу проверить доступ не убирайте: Codex без неё ставит скилл молча. Или поставьте сами:
+
 **Claude Code** — обновляется сам:
 ```
 /plugin marketplace add olgageliskhanova/mbf-dashboards-skill
 /plugin install mbf-dashboards@mbf-analytics
 ```
-Затем `/plugin` → Marketplaces → `mbf-analytics` → включить автообновление.
+Затем `/plugin` → Marketplaces → `mbf-analytics` → включить автообновление. Потом новый чат: «Проверь установку mbf-dashboards».
 
 **Claude (claude.ai, приложение)** — скачать [mbf-dashboards.zip](https://github.com/olgageliskhanova/mbf-dashboards-skill/raw/main/dist/mbf-dashboards.zip) и загрузить в настройках, раздел Skills. Сам не обновляется: раз в неделю-две скачайте и загрузите заново. Дата сборки — в начале скилла («Собрано: …»).
 
@@ -59,6 +65,8 @@ Claude Code: `/model`, затем `/effort xhigh`. Codex: `/model` — там ж
 codex plugin marketplace add olgageliskhanova/mbf-dashboards-skill
 codex plugin add mbf-dashboards@mbf-analytics
 ```
+Затем новый чат: «Проверь установку mbf-dashboards».
+
 Сам не обновляется. Раз в неделю-две обновить одной командой и начать новый чат:
 ```
 codex plugin marketplace upgrade
