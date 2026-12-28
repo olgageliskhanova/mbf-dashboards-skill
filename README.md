@@ -40,11 +40,16 @@ Claude Code: `/model`, затем `/effort xhigh`. Codex: `/model` — там ж
 
 **Claude (claude.ai, приложение)** — скачать [mbf-dashboards.zip](https://github.com/olgageliskhanova/mbf-dashboards-skill/raw/main/dist/mbf-dashboards.zip) и загрузить в настройках, раздел Skills. Сам не обновляется: раз в неделю-две скачайте и загрузите заново. Дата сборки — в начале скилла («Собрано: …»).
 
-**Codex** — написать в чате Codex:
+**Codex** — выполнить в терминале:
 ```
-$skill-installer установи скилл https://github.com/olgageliskhanova/mbf-dashboards-skill/tree/main/plugins/mbf-dashboards/skills/mbf-dashboards
+codex plugin marketplace add olgageliskhanova/mbf-dashboards-skill
+codex plugin add mbf-dashboards@mbf-analytics
 ```
-Обновить: удалить папку `~/.codex/skills/mbf-dashboards` и повторить команду.
+Сам не обновляется. Раз в неделю-две обновить одной командой и начать новый чат:
+```
+codex plugin marketplace upgrade
+```
+Ставили раньше через `$skill-installer` — сначала удалите папку `~/.codex/skills/mbf-dashboards`, иначе скилл будет стоять дважды.
 
 **Другой агент** — скопировать папку `plugins/mbf-dashboards/skills/mbf-dashboards` туда, где агент берёт скиллы.
 
